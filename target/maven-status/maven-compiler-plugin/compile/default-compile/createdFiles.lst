@@ -1,0 +1,11 @@
+com\example\audit\AuditingConfig.class
+com\example\audit\DatabaseAuditTrailDemo.class
+com\example\audit\Product.class
+com\example\audit\ProductEntityListener.class
+com\example\audit\AuditLogService.class
+com\example\audit\BaseAuditableEntity.class
+com\example\audit\AuditLog.class
+com\example\audit\AuditLogRepository.class
+com\example\audit\AuditorAwareImpl.class
+com\example\audit\ProductService.class
+com\example\audit\ProductRepository.class

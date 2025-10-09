@@ -1,0 +1,5 @@
+Database audit trail logger
+
+Description: Use JPA entity listeners or Spring Data's auditing features (@CreatedBy, @LastModifiedDate) to automatically log creation and modification details for database entities. Configure the application to automatically populate fields like createdAt, updatedAt, and updatedBy whenever an entity is persisted or updated.
+
+Skills Tested: JPA lifecycle events, auditing patterns, and Spring Data JPA features.

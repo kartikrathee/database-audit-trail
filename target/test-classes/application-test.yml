@@ -1,0 +1,26 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: password
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: false
+
+  security:
+    user:
+      name: testuser
+      password: testpass
+      roles: USER
+
+logging:
+  level:
+    com.example.audit: INFO
+    org.springframework.security: WARN
+    org.hibernate.SQL: WARN
